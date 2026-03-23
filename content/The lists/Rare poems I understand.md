@@ -4,3 +4,4 @@
 4. [TABACARIA](http://arquivopessoa.net/textos/163) by Fernando Pessoa
 5. [Les bijoux](https://www.poetica.fr/poeme-689/charles-baudelaire-les-bijoux/) by Charles Baudelaire
 6.  [Having a Coke with You](https://poets.org/poem/having-coke-you) by Frank O’Hara
+7. [The Way It Is](https://grateful.org/resource/the-way-it-is-william-stafford/) by William Stafford

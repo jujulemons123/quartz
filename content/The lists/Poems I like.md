@@ -1,3 +1,8 @@
+---
+title: Poems I like
+aliases:
+  - The lists/Rare poems I understand
+---
 1. [I died for Beauty - but was scarce](https://allpoetry.com/I-died-for-Beauty--but-was-scarce) by Emily Dickinson
 2. [Sonnet 53](https://www.poetryfoundation.org/poems/45094/sonnet-53-what-is-your-substance-whereof-are-you-made) by William Shakespeare
 3. [Five Songs - II](https://allpoetry.com/Five-Songs---II)by W H Auden

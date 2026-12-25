@@ -1,4 +1,4 @@
-<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/0_Le_Bouffon_au_luth_-_Frans_Hals_-_RF_1984-32_-_Louvre_2.JPG/1280px-0_Le_Bouffon_au_luth_-_Frans_Hals_-_RF_1984-32_-_Louvre_2.JPG" alt="The Lute Player by Frans Hals"><figcaption>The Lute Player by Frans Hals</figcaption></figure>
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Jules_Breton%2C_le_chant_de_l%27alouette.1884.jpg/1280px-Jules_Breton%2C_le_chant_de_l%27alouette.1884.jpg" alt="The Song of the Lark by Jules Breton"><figcaption>The Song of the Lark by Jules Breton</figcaption></figure>
 
 - [Spring 23](https://open.spotify.com/playlist/05r7cbvXSlgFbIFMEOPksY?si=d6546eac7f0b4dca)
 - [Summer 23](https://open.spotify.com/playlist/4VT51bOFw6fPzgHbTKx1rZ?si=cdf9dc3c129248f5)

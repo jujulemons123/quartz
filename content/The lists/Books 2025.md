@@ -1,4 +1,4 @@
-<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Vermeer_-_Girl_reading_a_letter_at_a_window%2C_Dresden%2C_2021_Cupid_restoration.jpg/1280px-Vermeer_-_Girl_reading_a_letter_at_a_window%2C_Dresden%2C_2021_Cupid_restoration.jpg" alt="Girl Reading a Letter at an Open Window by Johannes Vermeer"><figcaption>Girl Reading a Letter at an Open Window by Johannes Vermeer</figcaption></figure>
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/%28Barcelona%29_Possession_by_N%C3%A9stor_Mart%C3%ADn-Fern%C3%A1ndez_de_la_Torre_-_Museu_Nacional_d%27Art_de_Catalunya.jpg/1280px-%28Barcelona%29_Possession_by_N%C3%A9stor_Mart%C3%ADn-Fern%C3%A1ndez_de_la_Torre_-_Museu_Nacional_d%27Art_de_Catalunya.jpg" alt="Possession by Néstor Martín-Fernández de la Torre"><figcaption>Possession by Néstor Martín-Fernández de la Torre</figcaption></figure>
 
 1. _Babel_ by R.F. Kuang
 2. _The Rise of Christianity_ by Rodney Stark

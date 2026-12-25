@@ -1,4 +1,4 @@
-<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Vermeer_-_Girl_reading_a_letter_at_a_window%2C_Dresden%2C_2021_Cupid_restoration.jpg/1280px-Vermeer_-_Girl_reading_a_letter_at_a_window%2C_Dresden%2C_2021_Cupid_restoration.jpg" alt="Girl Reading a Letter at an Open Window by Johannes Vermeer"><figcaption>Girl Reading a Letter at an Open Window by Johannes Vermeer</figcaption></figure>
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Gijsbrecht_Leytens_-_Winter_landscape_with_gypsies.jpg/1280px-Gijsbrecht_Leytens_-_Winter_landscape_with_gypsies.jpg" alt="Winter landscape with gypsies by Gijsbrecht Leytens"><figcaption>Winter landscape with gypsies by Gijsbrecht Leytens</figcaption></figure>
 
 1. _East of Eden_ by John Steinbeck
 2. _The Trial_ by Franz Kafka 

@@ -1,9 +1,32 @@
-1. Limeira 
-2. Rio de Janeiro 
-3. London
+1. London
+2. Limeira
+3. Rio de Janeiro
 4. Annecy
 5. La Clusaz
-6. 1. Bourg-Saint-Maurice
+6. Bourg-Saint-Maurice
 7. Berlin
 8. Paris
 9. New York
+10. Manchester
+11. Cambridge
+12. Bath
+13. Oxford
+14. Brighton
+15. Edinburgh
+16. Glencoe
+17. Glenfinnan
+18. Inverness
+19. Menorca
+20. Newquay
+21. Palm Beach
+22. Miami
+23. Vancouver
+24. Tofino
+25. Baden-Baden
+26. Vienna
+27. Birmingham
+28. San Francisco
+29. Berkeley
+30. São Sebastião
+31. Rome
+32. Buenos Aires

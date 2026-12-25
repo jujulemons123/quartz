@@ -21,3 +21,6 @@
 21. [The Swing](https://en.wikipedia.org/wiki/The_Swing_%28Fragonard%29) by Jean-Honoré Fragonard
 22. [A Bar at the Folies-Bergère ](https://en.wikipedia.org/wiki/A_Bar_at_the_Folies-Berg%C3%A8re)by Édouard Manet
 23. [The Burning of the Houses of Lords and Commons, 16th October, 1834](https://en.wikipedia.org/wiki/The_Burning_of_the_Houses_of_Lords_and_Commons) by J. M. W. Turner
+24. [The Land of Cockaigne](https://en.wikipedia.org/wiki/The_Land_of_Cockaigne_%28Bruegel%29) by Pieter Bruegel the Elder
+25. [Abaporu](https://en.wikipedia.org/wiki/Abaporu) by Tarsila do Amaral
+26. [The Hunters in the Snow](https://en.wikipedia.org/wiki/The_Hunters_in_the_Snow) by Pieter Bruegel the Elder

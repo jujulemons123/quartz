@@ -1,4 +1,4 @@
-<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/%28Barcelona%29_Possession_by_N%C3%A9stor_Mart%C3%ADn-Fern%C3%A1ndez_de_la_Torre_-_Museu_Nacional_d%27Art_de_Catalunya.jpg/1280px-%28Barcelona%29_Possession_by_N%C3%A9stor_Mart%C3%ADn-Fern%C3%A1ndez_de_la_Torre_-_Museu_Nacional_d%27Art_de_Catalunya.jpg" alt="Possession by Néstor Martín-Fernández de la Torre"><figcaption>Possession by Néstor Martín-Fernández de la Torre</figcaption></figure>
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/3/33/Joseph_Mallord_William_Turner_-_Norham_Castle%2C_Sunrise_-_WGA23182.jpg" alt="Norham Castle, Sunrise by J. M. W. Turner"><figcaption>Norham Castle, Sunrise by J. M. W. Turner</figcaption></figure>
 
 1. _Babel_ by R.F. Kuang
 2. _The Rise of Christianity_ by Rodney Stark

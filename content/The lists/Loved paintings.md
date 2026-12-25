@@ -1,3 +1,5 @@
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Judith_Beheading_Holofernes-Caravaggio_%28c.1598-9%29.jpg/1280px-Judith_Beheading_Holofernes-Caravaggio_%28c.1598-9%29.jpg" alt="Judith Beheading Holofernes by Caravaggio"><figcaption>Judith Beheading Holofernes by Caravaggio</figcaption></figure>
+
 1. [Light and Colour (Goethe's Theory) – The Morning after the Deluge – Moses Writing the Book of Genesis](https://en.wikipedia.org/wiki/Light_and_Colour_(Goethe%27s_Theory)_%E2%80%93_The_Morning_after_the_Deluge_%E2%80%93_Moses_Writing_the_Book_of_Genesis#/media/File:Unmatinapresledeluge.jpg) by J. M. W. Turner
 2. [The Coronation of Napoleon](https://en.wikipedia.org/wiki/The_Coronation_of_Napoleon) by Jacques-Louis David
 3. [Judith Beheading Holofernes](https://en.wikipedia.org/wiki/Judith_Beheading_Holofernes_%28Caravaggio%29) by Caravaggio

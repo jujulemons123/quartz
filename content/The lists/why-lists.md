@@ -1,7 +1,7 @@
 --- 
 title: Why lists?
 ---
-<img src="assets/Bar.jpg" width="500">
+<figure><img src="assets/Bar.jpg" alt="A Bar at the Folies-Bergère by Édouard Manet"><figcaption>A Bar at the Folies-Bergère by Édouard Manet</figcaption></figure>
 
 I love lists. I like reading them almost as much as I like making them. When I write down the things on my desk – lamp, book, pen, Paddington stuffed toy (a gift for my cousin's child), card, rock, another book – they regain their solidity. Their soft, fleshy parts are restrained by contours. In lists, there is an attempt to grasp at something. ("Now is night," I'm trying to say.)
 

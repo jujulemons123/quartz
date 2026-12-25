@@ -1,3 +1,5 @@
+<figure><div class="crop"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Abaporu_en_el_MALBA.jpg/1920px-Abaporu_en_el_MALBA.jpg" alt="Abaporu by Tarsila do Amaral"></div><figcaption>Abaporu by Tarsila do Amaral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Abaporu_en_el_MALBA.jpg">Archer2025</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, cropped</figcaption></figure>
+
 1. London
 2. Limeira
 3. Rio de Janeiro

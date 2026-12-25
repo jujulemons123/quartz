@@ -1,4 +1,4 @@
-<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Judith_Beheading_Holofernes-Caravaggio_%28c.1598-9%29.jpg/1280px-Judith_Beheading_Holofernes-Caravaggio_%28c.1598-9%29.jpg" alt="Judith Beheading Holofernes by Caravaggio"><figcaption>Judith Beheading Holofernes by Caravaggio</figcaption></figure>
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Gustav_Klimt_-_Fritza_Riedler_-_3379_-_%C3%96sterreichische_Galerie_Belvedere.jpg/1280px-Gustav_Klimt_-_Fritza_Riedler_-_3379_-_%C3%96sterreichische_Galerie_Belvedere.jpg" alt="Fritza Riedler by Gustav Klimt"><figcaption>Fritza Riedler by Gustav Klimt</figcaption></figure>
 
 1. [Light and Colour (Goethe's Theory) – The Morning after the Deluge – Moses Writing the Book of Genesis](https://en.wikipedia.org/wiki/Light_and_Colour_(Goethe%27s_Theory)_%E2%80%93_The_Morning_after_the_Deluge_%E2%80%93_Moses_Writing_the_Book_of_Genesis#/media/File:Unmatinapresledeluge.jpg) by J. M. W. Turner
 2. [The Coronation of Napoleon](https://en.wikipedia.org/wiki/The_Coronation_of_Napoleon) by Jacques-Louis David
@@ -31,3 +31,6 @@
 29. [Exhibition of a Rhinoceros at Venice](https://www.nationalgallery.org.uk/paintings/pietro-longhi-exhibition-of-a-rhinoceros-at-venice) by Pietro Longhi
 30. [The Loge](https://en.wikipedia.org/wiki/La_Loge) by Pierre-Auguste Renoir
 31. [Paris Street; Rainy Day](https://en.wikipedia.org/wiki/Paris_Street;_Rainy_Day) by Gustave Caillebotte
+32. [Fritza Riedler](https://artsandculture.google.com/asset/GQHZHnGJ1KuvOg) by Gustav Klimt
+33. [Winter landscape with campfire](https://www.khm.at/en/artworks/winterlandschaft-mit-lagerfeuer-1136-1) by Gijsbrecht Leytens
+34. [Norham Castle, Sunrise](https://en.wikipedia.org/wiki/Norham_Castle,_Sunrise) by J. M. W. Turner

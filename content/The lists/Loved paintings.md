@@ -24,3 +24,8 @@
 24. [The Land of Cockaigne](https://en.wikipedia.org/wiki/The_Land_of_Cockaigne_%28Bruegel%29) by Pieter Bruegel the Elder
 25. [Abaporu](https://en.wikipedia.org/wiki/Abaporu) by Tarsila do Amaral
 26. [The Hunters in the Snow](https://en.wikipedia.org/wiki/The_Hunters_in_the_Snow) by Pieter Bruegel the Elder
+27. [Girl Reading a Letter at an Open Window](https://en.wikipedia.org/wiki/Girl_Reading_a_Letter_at_an_Open_Window) by Johannes Vermeer
+28. [Woman at the Window](https://khm.at/en/object/2103) by Jacobus Vrel
+29. [Exhibition of a Rhinoceros at Venice](https://www.nationalgallery.org.uk/paintings/pietro-longhi-exhibition-of-a-rhinoceros-at-venice) by Pietro Longhi
+30. [The Loge](https://en.wikipedia.org/wiki/La_Loge) by Pierre-Auguste Renoir
+31. [Paris Street; Rainy Day](https://en.wikipedia.org/wiki/Paris_Street;_Rainy_Day) by Gustave Caillebotte

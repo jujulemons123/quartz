@@ -63,6 +63,10 @@ const config: QuartzConfig = {
       Plugin.ComponentResources(),
       Plugin.ContentPage(),
       Plugin.FolderPage({
+        sort: (a, b) =>
+          (a.frontmatter?.title ?? "").localeCompare(b.frontmatter?.title ?? "", undefined, {
+            numeric: true,
+          }),
         showFolderTitle: false,
         showFolderCount: false,
       }),

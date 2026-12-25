@@ -61,3 +61,27 @@ figcaption a { color: inherit !important; font-weight: 400 !important; backgroun
 figcaption .external-icon { display: none; }
 
 .center > hr { display: none; }
+
+// Smaller overall scale
+body { font-size: 15px; line-height: 1.55; }
+.page > #quartz-body .center { max-width: 608px; }
+.page > #quartz-body .page-header { margin-top: 1.7rem !important; }
+.article-title { font-size: 1.75rem; }
+.breadcrumb-container { font-size: 10.5px; margin-bottom: 0.4rem; }
+.dek { font-size: 1rem; margin-bottom: 1.1rem; }
+figure { margin: 1rem 0 1.6rem; }
+article figure > img { width: auto; max-height: 440px; margin: 0 auto !important; }
+article .crop { width: 377px; max-width: 100%; margin: 0 auto; }
+figcaption { font-size: 0.78rem; margin-top: 0.5rem; }
+article ol > li { padding: 0.42rem 0 0.42rem 2.2rem; }
+article ol > li::before { top: 0.62rem; font-size: 10.5px; }
+article > ul > li { padding: 0.42rem 0; }
+article .rows > a.row { padding: 0.7rem 0; }
+.row-title { font-size: 1.08rem; }
+.page-title { font-size: 2.2rem !important; }
+.page > #quartz-body .sidebar.left { padding: 0.6rem 1.5rem !important; }
+.page > #quartz-body .sidebar.left > .flex-component { flex-basis: 220px; }
+@media (min-width: 801px) { .page > #quartz-body .sidebar.left { min-height: 64px; } }
+@media (max-width: 600px) { .article-title { font-size: 1.6rem; } .page-title { font-size: 2rem !important; } }
+article ol > li::before { top: 0.74rem; }
+@media (max-width: 600px) { article figure > img { max-height: none; } }

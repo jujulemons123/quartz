@@ -1,4 +1,4 @@
-<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Gustav_Klimt_-_Fritza_Riedler_-_3379_-_%C3%96sterreichische_Galerie_Belvedere.jpg/1280px-Gustav_Klimt_-_Fritza_Riedler_-_3379_-_%C3%96sterreichische_Galerie_Belvedere.jpg" alt="Fritza Riedler by Gustav Klimt"><figcaption>Fritza Riedler by Gustav Klimt</figcaption></figure>
+<figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Gustav_Klimt_-_Fritza_Riedler_-_3379_-_%C3%96sterreichische_Galerie_Belvedere.jpg/960px-Gustav_Klimt_-_Fritza_Riedler_-_3379_-_%C3%96sterreichische_Galerie_Belvedere.jpg" width="960" height="1098" alt="Fritza Riedler by Gustav Klimt"><figcaption>Fritza Riedler by Gustav Klimt</figcaption></figure>
 
 1. [Light and Colour (Goethe's Theory) – The Morning after the Deluge – Moses Writing the Book of Genesis](https://en.wikipedia.org/wiki/Light_and_Colour_(Goethe%27s_Theory)_%E2%80%93_The_Morning_after_the_Deluge_%E2%80%93_Moses_Writing_the_Book_of_Genesis#/media/File:Unmatinapresledeluge.jpg) by J. M. W. Turner
 2. [The Coronation of Napoleon](https://en.wikipedia.org/wiki/The_Coronation_of_Napoleon) by Jacques-Louis David

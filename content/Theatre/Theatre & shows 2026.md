@@ -1,4 +1,4 @@
-<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/La_Loge_Pierre-Auguste_Renoir_1874.jpg/1280px-La_Loge_Pierre-Auguste_Renoir_1874.jpg" alt="The Loge by Pierre-Auguste Renoir"><figcaption>The Loge by Pierre-Auguste Renoir</figcaption></figure>
+<figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/La_Loge_Pierre-Auguste_Renoir_1874.jpg/960px-La_Loge_Pierre-Auguste_Renoir_1874.jpg" width="960" height="1200" alt="The Loge by Pierre-Auguste Renoir"><figcaption>The Loge by Pierre-Auguste Renoir</figcaption></figure>
 
 1. Hamilton - Victoria Palace Theatre
 2. La Traviata - The Royal Opera House

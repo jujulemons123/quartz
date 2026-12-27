@@ -1,4 +1,4 @@
-<figure><img src="https://upload.wikimedia.org/wikipedia/commons/9/91/Gysbrecht_Lytens_-_Winterlandschaft_mit_lagernden_Zigeunern_-_GG_9111_-_Kunsthistorisches_Museum.jpg" alt="Winter landscape with campfire by Gijsbrecht Leytens"><figcaption>Winter landscape with campfire by Gijsbrecht Leytens</figcaption></figure>
+<figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Gysbrecht_Lytens_-_Winterlandschaft_mit_lagernden_Zigeunern_-_GG_9111_-_Kunsthistorisches_Museum.jpg/960px-Gysbrecht_Lytens_-_Winterlandschaft_mit_lagernden_Zigeunern_-_GG_9111_-_Kunsthistorisches_Museum.jpg" width="960" height="1143" alt="Winter landscape with campfire by Gijsbrecht Leytens"><figcaption>Winter landscape with campfire by Gijsbrecht Leytens</figcaption></figure>
 
 1. _East of Eden_ by John Steinbeck
 2. _The Trial_ by Franz Kafka 

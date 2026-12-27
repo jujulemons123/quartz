@@ -1,4 +1,4 @@
-<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Pieter_Bruegel_d._%C3%84._%281525-1569%29_-_Das_Schlaraffenland_-_8940_-_Bavarian_State_Painting_Collections.jpg/1280px-Pieter_Bruegel_d._%C3%84._%281525-1569%29_-_Das_Schlaraffenland_-_8940_-_Bavarian_State_Painting_Collections.jpg" alt="The Land of Cockaigne by Pieter Bruegel the Elder"><figcaption>The Land of Cockaigne by Pieter Bruegel the Elder</figcaption></figure>
+<figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Pieter_Bruegel_d._%C3%84._%281525-1569%29_-_Das_Schlaraffenland_-_8940_-_Bavarian_State_Painting_Collections.jpg/1280px-Pieter_Bruegel_d._%C3%84._%281525-1569%29_-_Das_Schlaraffenland_-_8940_-_Bavarian_State_Painting_Collections.jpg" width="1280" height="842" alt="The Land of Cockaigne by Pieter Bruegel the Elder"><figcaption>The Land of Cockaigne by Pieter Bruegel the Elder</figcaption></figure>
 
 1. Brazil
 2. Puerto Rico 

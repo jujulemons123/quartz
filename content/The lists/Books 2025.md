@@ -1,4 +1,4 @@
-<figure><img src="https://upload.wikimedia.org/wikipedia/commons/3/33/Joseph_Mallord_William_Turner_-_Norham_Castle%2C_Sunrise_-_WGA23182.jpg" alt="Norham Castle, Sunrise by J. M. W. Turner"><figcaption>Norham Castle, Sunrise by J. M. W. Turner</figcaption></figure>
+<figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Joseph_Mallord_William_Turner_-_Norham_Castle%2C_Sunrise_-_WGA23182.jpg/1280px-Joseph_Mallord_William_Turner_-_Norham_Castle%2C_Sunrise_-_WGA23182.jpg" width="1280" height="944" alt="Norham Castle, Sunrise by J. M. W. Turner"><figcaption>Norham Castle, Sunrise by J. M. W. Turner</figcaption></figure>
 
 1. _Babel_ by R.F. Kuang
 2. _The Rise of Christianity_ by Rodney Stark

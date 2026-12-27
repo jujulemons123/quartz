@@ -1,4 +1,4 @@
-<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Longhi_-_Exhibition_of_a_Rhinoceros_at_Venice%2C_probably_1751%2C_NG1101.jpg/1280px-Longhi_-_Exhibition_of_a_Rhinoceros_at_Venice%2C_probably_1751%2C_NG1101.jpg" alt="Exhibition of a Rhinoceros at Venice by Pietro Longhi"><figcaption>Exhibition of a Rhinoceros at Venice by Pietro Longhi</figcaption></figure>
+<figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Longhi_-_Exhibition_of_a_Rhinoceros_at_Venice%2C_probably_1751%2C_NG1101.jpg/960px-Longhi_-_Exhibition_of_a_Rhinoceros_at_Venice%2C_probably_1751%2C_NG1101.jpg" width="960" height="1234" alt="Exhibition of a Rhinoceros at Venice by Pietro Longhi"><figcaption>Exhibition of a Rhinoceros at Venice by Pietro Longhi</figcaption></figure>
 
 1. Perfect Days, 2023
 2. The Death of Stalin, 2017

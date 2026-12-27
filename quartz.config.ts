@@ -4,16 +4,16 @@ import * as Plugin from "./quartz/plugins"
 const config: QuartzConfig = {
   configuration: {
     pageTitle: "JGW's Archive",
-    enableGPA: false,
-    enablePageViews: false,
+    enableSPA: false,
+    analytics: null,
+    locale: "en-GB",
     defaultDateType: "created",
-    generateSocialImages: false,
     baseUrl: "jgw-archive.com",
-    ignorePatterns: [],
+    ignorePatterns: ["CNAME.md"],
     enablePopovers: true, // Turns on popovers
     theme: {
-      fontOrigin: "googleFonts",
-      cdnCaching: true,
+      fontOrigin: "local", // font files are in quartz/static/fonts
+      cdnCaching: false,
       typography: {
         header: "Lora",
         body: "Lora",
@@ -49,13 +49,16 @@ const config: QuartzConfig = {
     transformers: [
       Plugin.FrontMatter(),
       Plugin.CreatedModifiedDate({ priority: ["frontmatter", "filesystem"] }),
-      Plugin.Latex({ renderEngine: "katex" }),
-      Plugin.SyntaxHighlighting(),
-      Plugin.ObsidianFlavoredMarkdown({ enableInHtmlEmbed: false }),
+      Plugin.ObsidianFlavoredMarkdown({
+        enableInHtmlEmbed: false,
+        mermaid: false,
+        callouts: false,
+      }),
       Plugin.GitHubFlavoredMarkdown(),
       Plugin.TableOfContents(),
       Plugin.CrawlLinks({ markdownLinkResolution: "shortest" }),
       Plugin.Description(),
+      Plugin.FigureSize(),
     ],
     filters: [Plugin.RemoveDrafts()],
     emitters: [
@@ -67,8 +70,6 @@ const config: QuartzConfig = {
           (a.frontmatter?.title ?? "").localeCompare(b.frontmatter?.title ?? "", undefined, {
             numeric: true,
           }),
-        showFolderTitle: false,
-        showFolderCount: false,
       }),
       Plugin.TagPage(),
       Plugin.ContentIndex({ enableSiteMap: true, enableRSS: true }),

@@ -121,6 +121,9 @@ function clearActivePopover() {
 }
 
 document.addEventListener("nav", () => {
+  // Hover previews need a mouse. On touch screens they made links need a second tap.
+  if (!window.matchMedia("(hover: hover) and (pointer: fine)").matches) return
+
   const links = [...document.querySelectorAll("a.internal")] as HTMLAnchorElement[]
   for (const link of links) {
     link.addEventListener("mouseenter", mouseEnterHandler)

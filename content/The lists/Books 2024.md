@@ -1,4 +1,4 @@
-<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Joseph_Mallord_William_Turner_-_The_Burning_of_the_Houses_of_Lords_and_Commons%2C_16_October_1834_-_1942.647_-_Cleveland_Museum_of_Art.jpg/1280px-Joseph_Mallord_William_Turner_-_The_Burning_of_the_Houses_of_Lords_and_Commons%2C_16_October_1834_-_1942.647_-_Cleveland_Museum_of_Art.jpg" alt="The Burning of the Houses of Lords and Commons by J. M. W. Turner"><figcaption>The Burning of the Houses of Lords and Commons by J. M. W. Turner</figcaption></figure>
+<figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Joseph_Mallord_William_Turner_-_The_Burning_of_the_Houses_of_Lords_and_Commons%2C_16_October_1834_-_1942.647_-_Cleveland_Museum_of_Art.jpg/1280px-Joseph_Mallord_William_Turner_-_The_Burning_of_the_Houses_of_Lords_and_Commons%2C_16_October_1834_-_1942.647_-_Cleveland_Museum_of_Art.jpg" width="1280" height="951" alt="The Burning of the Houses of Lords and Commons by J. M. W. Turner"><figcaption>The Burning of the Houses of Lords and Commons by J. M. W. Turner</figcaption></figure>
 
 1. _Napoleon the Great_ by Andrew Roberts 
 2. _The Hatred of Poetry_ by Ben Lerner

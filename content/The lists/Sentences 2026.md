@@ -1,4 +1,4 @@
-<figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Ramon_Casas_-_Laziness_-_Google_Art_Project.jpg/1280px-Ramon_Casas_-_Laziness_-_Google_Art_Project.jpg" alt="Laziness by Ramon Casas"><figcaption>Laziness by Ramon Casas</figcaption></figure>
+<figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Ramon_Casas_-_Laziness_-_Google_Art_Project.jpg/960px-Ramon_Casas_-_Laziness_-_Google_Art_Project.jpg" width="960" height="1165" alt="Laziness by Ramon Casas"><figcaption>Laziness by Ramon Casas</figcaption></figure>
 
 1. A blow, expected, repeated, falling on a bruise, with no smart or shock of surprise, only a dull and sickening pain and the doubt whether another like it could be borne - that was how it felt.
 2. Sometimes, I feel the past and the future pressing so hard on either side that there’s no room for the present at all.
